@@ -1,1 +1,4 @@
-makefun-keypair.json`ncredentials.json`n*.tar.gz`nout/
+makefun-keypair.json
+credentials.json
+*.tar.gz
+out/
